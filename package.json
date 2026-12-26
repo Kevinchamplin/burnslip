@@ -1,0 +1,13 @@
+{
+  "name": "burnslip",
+  "version": "1.0.0",
+  "description": "Send a password or private note as a link that opens once. Command line and MCP server for burnslip.com.",
+  "type": "module",
+  "bin": { "burnslip": "cli/burnslip.mjs" },
+  "files": ["cli/burnslip.mjs"],
+  "engines": { "node": ">=20" },
+  "homepage": "https://burnslip.com/ai",
+  "repository": { "type": "git", "url": "git+https://github.com/Kevinchamplin/burnslip.git" },
+  "author": "Champlin Enterprises, LLC",
+  "license": "UNLICENSED"
+}

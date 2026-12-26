@@ -1,0 +1,5 @@
+Contact: https://champlinenterprises.com/contact
+Expires: 2027-12-26T00:00:00Z
+Preferred-Languages: en
+Canonical: https://burnslip.com/.well-known/security.txt
+Policy: https://github.com/Kevinchamplin/burnslip/security/policy

@@ -1,0 +1,61 @@
+# BurnSlip: pretty reveal URLs + defense-in-depth file denial.
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # One address. Browsers carry the #key across a redirect, so secret links survive.
+  RewriteCond %{HTTP_HOST} ^www\.burnslip\.com$ [NC]
+  RewriteRule ^(.*)$ https://burnslip.com/$1 [R=301,L]
+  # /s/<id> -> s.php?id=<id>
+  RewriteRule ^s/([A-Za-z0-9_-]{1,32})/?$ s.php?id=$1 [L,QSA]
+  # Clean URLs for the content pages
+  RewriteRule ^\.well-known/security\.txt$ security.txt [L]
+  RewriteRule ^docs/?$ docs.php [L]
+  RewriteRule ^whats-new/?$ whats-new.php [L]
+  RewriteRule ^ai/?$ ai.php [L]
+  # The connector AI assistants use
+  RewriteRule ^mcp/?$ mcp.php [L]
+  RewriteRule ^(send-password-securely|share-api-key|self-destructing-note)/?$ use.php?p=$1 [L]
+</IfModule>
+
+# PHP pages set these themselves; this covers the static files.
+<IfModule mod_headers.c>
+  Header always unset X-Powered-By
+  <FilesMatch "(?i)\.(css|js|svg|png|ico|woff2|txt|xml|webmanifest)$">
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains"
+    Header always set Referrer-Policy "no-referrer"
+  </FilesMatch>
+  <FilesMatch "(?i)\.svg$">
+    Header always set Content-Security-Policy "default-src 'none'; style-src 'unsafe-inline'"
+  </FilesMatch>
+</IfModule>
+
+ErrorDocument 404 /404.php
+
+# Never serve the config, the schema, the lib includes, or dev docs as files.
+<FilesMatch "(?i)^(config\.php|config\.sample\.php|.*\.sql|.*\.md)$">
+  Require all denied
+</FilesMatch>
+
+RedirectMatch 404 (?i)^/lib/
+
+# Addresses that moved when the official brand kit landed. Apps and old previews still ask for them.
+RedirectMatch 301 ^/assets/og\.png$ /assets/brand/social.png
+RedirectMatch 301 ^/assets/favicon\.svg$ /assets/brand/favicon.svg
+RedirectMatch 301 ^/(assets/)?apple-touch-icon(-precomposed)?\.png$ /assets/brand/apple-touch-icon.png
+
+AddType application/manifest+json .webmanifest
+
+# Long-cache the static assets (versioned via ?v=)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType image/svg+xml "access plus 7 days"
+  ExpiresByType image/png "access plus 7 days"
+  ExpiresByType image/x-icon "access plus 7 days"
+  ExpiresByType image/vnd.microsoft.icon "access plus 7 days"
+  ExpiresByType font/woff2 "access plus 30 days"
+</IfModule>
