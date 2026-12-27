@@ -174,7 +174,8 @@ function ot_nav(string $active = ''): void
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="BurnSlip home"><?= ot_logo('dark', 40) ?></a>
       <nav class="site-nav" aria-label="Primary">
-        <?= $link('/docs', 'How it works', 'docs') ?>
+        <?= $link('/docs', 'How it works', 'docs', 'nav-wide') ?>
+        <?= $link('/safe', 'Is it safe?', 'safe') ?>
         <?= $link('/ai', 'Use with AI', 'ai') ?>
         <?= $link('/whats-new', "What's new", 'news', 'nav-optional') ?>
         <?= $link('/', 'Send a secret', 'home', 'nav-cta') ?>
@@ -200,6 +201,7 @@ function ot_footer(): void
       </nav>
       <nav aria-label="About BurnSlip">
         <p class="footer-head">BurnSlip</p>
+        <a href="/safe">Is it safe?</a>
         <a href="/docs">How it works</a>
         <a href="/docs#limits">Honest limits</a>
         <a href="/privacy">Privacy</a>

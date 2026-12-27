@@ -35,6 +35,7 @@
 - Send a password securely: https://burnslip.com/send-password-securely
 - Share an API key: https://burnslip.com/share-api-key
 - Self-destructing note: https://burnslip.com/self-destructing-note
+- Is it safe? https://burnslip.com/safe
 - Privacy: https://burnslip.com/privacy
 - Terms: https://burnslip.com/terms
 - What's new: https://burnslip.com/whats-new

@@ -117,10 +117,33 @@ foreach (OT_TTL_OPTIONS as $sec => $label) {
     <section class="wrap steps-section" aria-labelledby="steps-h">
       <h2 id="steps-h">Three steps, about ten seconds</h2>
       <ol class="steps">
-        <li><h3>Paste it</h3><p>Your browser locks the secret with AES-256 encryption and keeps the key in the link.</p></li>
+        <li><h3>Paste it</h3><p>Your browser scrambles the secret and puts the only key in your link.</p></li>
         <li><h3>Send the link</h3><p>Text, email or chat all work. The message holds only a link, never the secret.</p></li>
         <li><h3>It burns</h3><p>They press Reveal, copy it, and it&rsquo;s deleted from our server in the same moment.</p></li>
       </ol>
+    </section>
+
+    <section class="trust-band" aria-labelledby="trust-h">
+      <div class="wrap trust-grid">
+        <div>
+          <h2 id="trust-h">Even we can&rsquo;t open it</h2>
+          <p class="trust-lede">You&rsquo;re about to send something private. You should know what happens to it.</p>
+          <dl class="proof">
+            <div><dt>What you type</dt><dd>Maple-Tuesday-88</dd></div>
+            <div><dt>What reaches us</dt><dd class="proof-locked">kQ7v0XzR2mYt9LwB4sNcUe1pHj6aGf8D&hellip;</dd></div>
+          </dl>
+          <p class="proof-note">An example. The real thing is even longer.</p>
+        </div>
+        <div>
+          <ul class="reasons">
+            <li><h3>Locked before it leaves you</h3><p>Your browser scrambles your secret. The only key is in the link you send, and it never reaches us.</p></li>
+            <li><h3>Gone after one look</h3><p>Once it&rsquo;s opened, we delete it from BurnSlip. If nobody opens it, it expires.</p></li>
+            <li><h3>Don&rsquo;t take our word for it</h3><p>Our <a href="https://github.com/Kevinchamplin/burnslip" rel="noopener">code is public</a>, so anyone can check how it works.</p></li>
+            <li><h3>Made by people you can reach</h3><p><a href="https://champlinenterprises.com" rel="noopener">Champlin Enterprises</a> in Chicago built BurnSlip to send passwords to our own clients.</p></li>
+          </ul>
+          <a class="btn btn-cream" href="/safe">Is it safe? The plain answer</a>
+        </div>
+      </div>
     </section>
 
     <section class="tint-band" aria-labelledby="cmp-h">
@@ -162,7 +185,7 @@ foreach (OT_TTL_OPTIONS as $sec => $label) {
       <div class="wrap split-section">
         <div>
           <h2 id="faq-h">Fair questions</h2>
-          <p>You&rsquo;re trusting us with something private. <a href="/docs">See exactly how it works</a>, limits included.</p>
+          <p>You&rsquo;re trusting us with something private. <a href="/safe">See why it&rsquo;s safe</a>, or <a href="/docs">exactly how it works</a>, limits included.</p>
         </div>
         <div class="faq">
           <?php foreach ($faq as $q => $a): ?>

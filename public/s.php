@@ -31,7 +31,7 @@ ot_nav('');
         </li>
         <li class="assure">
           <span class="assure-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg></span>
-          <div><h3>One view, then destroyed</h3>
+          <div><h3>One view, then gone</h3>
           <p>Revealing it deletes it from our server in the same moment.</p></div>
         </li>
         <li class="assure">
@@ -52,8 +52,8 @@ ot_nav('');
         <span class="medallion" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
         <h1>Someone shared a secret with you.</h1>
         <p class="result-note">
-          You can view this <strong>once</strong>. The moment you reveal it, it&rsquo;s permanently
-          destroyed, so be ready to read or copy it now.
+          You can view this <strong>once</strong>. Once you reveal it, it&rsquo;s deleted from BurnSlip
+          and the link stops working, so be ready to copy it.
         </p>
         <button type="button" id="reveal-btn" class="btn btn-primary btn-lg">
           <span class="btn-label">Reveal secret</span>
@@ -67,6 +67,7 @@ ot_nav('');
         </div>
 
         <p class="error" id="r-error" role="alert"></p>
+        <p class="who">BurnSlip is a free service from Champlin Enterprises. We&rsquo;ll never ask you to sign in, pay or download anything. <a href="/safe#received" target="_blank" rel="noopener noreferrer">Is this safe?<span class="sr"> (opens in a new tab)</span></a></p>
       </div>
 
       <div id="r-reveal" class="hidden">
