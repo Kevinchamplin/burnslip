@@ -10,7 +10,7 @@ import path from 'node:path';
 import readline from 'node:readline';
 import tty from 'node:tty';
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const SITE = siteAddress(process.env.BURNSLIP_URL || 'https://burnslip.com'); // set it only if you host your own
 
 const TTL = { '5m': 300, '1h': 3600, '1d': 86400, '3d': 259200, '7d': 604800 };

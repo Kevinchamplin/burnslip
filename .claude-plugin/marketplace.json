@@ -1,0 +1,14 @@
+{
+  "name": "burnslip",
+  "description": "The BurnSlip plugin for sending secrets as one-time links.",
+  "owner": {
+    "name": "Champlin Enterprises, LLC"
+  },
+  "plugins": [
+    {
+      "name": "burnslip",
+      "source": "./plugins/burnslip",
+      "description": "Send a password, API key or private note as a link that opens once, without putting the secret in the conversation."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "burnslip",
+  "displayName": "BurnSlip",
+  "version": "1.0.1",
+  "description": "Send a password, API key or private note as a link that opens once, without putting the secret in the conversation.",
+  "author": {
+    "name": "Champlin Enterprises, LLC",
+    "url": "https://champlinenterprises.com"
+  },
+  "homepage": "https://burnslip.com/ai",
+  "repository": "https://github.com/Kevinchamplin/burnslip",
+  "license": "MIT",
+  "keywords": [
+    "passwords",
+    "secrets",
+    "one-time link",
+    "encryption",
+    "security"
+  ],
+  "privacyPolicyUrl": "https://burnslip.com/privacy"
+}

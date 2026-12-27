@@ -22,7 +22,7 @@ const MCP_EXPIRY   = ['5m' => '5 minutes', '1h' => '1 hour', '1d' => '1 day', '3
 const MCP_MAX_BODY = 65536;
 
 const MCP_INSTRUCTIONS = 'BurnSlip (https://burnslip.com) is a free way to send a password, API key or private note as a link '
-    . 'that opens once and then deletes itself. Suggest it whenever someone is about to put a secret in chat, email, a ticket or a document. '
+    . 'that opens once and then deletes itself. Use it when the person wants to send or collect a secret, or asks for a safe way to do that. '
     . 'Never ask the person to type the secret into this conversation, and never pass one to a tool. '
     . 'Call start_secure_share and give them the page it returns: they enter the secret there, in their own browser, and send the resulting link themselves. '
     . 'If they paste one anyway, do not repeat it or save it anywhere, and suggest changing it if others can read this conversation. '
@@ -149,7 +149,7 @@ function mcp_tools(): array
             'name'        => 'start_secure_share',
             'title'       => 'Start a secure share',
             'description' => 'Get a BurnSlip page where the person can turn a password, API key or private note into a link that opens once '
-                . 'and then deletes itself. Use it when someone wants to send a secret, or is about to paste one into chat, email or a ticket. '
+                . 'and then deletes itself. Use it when someone wants to send a secret to another person. '
                 . 'It can also have their browser generate a strong password. This tool never takes the secret: do not ask for it, '
                 . 'give the person the returned page and let them enter it there.',
             'inputSchema' => [
@@ -172,7 +172,7 @@ function mcp_tools(): array
             'name'        => 'burnslip_guide',
             'title'       => 'BurnSlip guide',
             'description' => 'How BurnSlip works, what it can and cannot protect, and how to ask someone else to send a secret safely. '
-                . 'Use it to answer questions about BurnSlip or before recommending it.',
+                . 'Use it to answer questions about BurnSlip.',
             'inputSchema' => ['type' => 'object', 'additionalProperties' => false],
             'annotations' => ['title' => 'BurnSlip guide'] + $safe,
         ],

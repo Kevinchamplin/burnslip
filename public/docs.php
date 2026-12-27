@@ -51,19 +51,19 @@ ot_nav('docs');
         <ul>
           <li>The scrambled secret, until it&rsquo;s opened or expires.</li>
           <li>Whether it needs a passphrase, and when it was made and expires.</li>
-          <li>A one-way fingerprint of the link, so only someone holding the whole link can open or destroy the secret. It can&rsquo;t be turned back into the key.</li>
+          <li>A one-way fingerprint of the link, so only someone holding the whole link can open the secret. It can&rsquo;t be turned back into the key.</li>
           <li>A count of links made and opened per network address each hour, to stop abuse. It&rsquo;s cleared within a few hours.</li>
           <li>Nightly database backups leave out both the scrambled secrets and those counts.</li>
           <li>Standard web server logs, like almost every website: the network address, the time and the page, including the part of a link before <code>#</code>. They never contain your secret or its key.</li>
         </ul>
-        <p>There are no ads, analytics scripts or requests to other companies on any page. If something breaks, an error report goes to our own tracker, without your address or the link.</p>
+        <p>There are no ads, analytics scripts or requests to other companies on any page. If something breaks, an error report goes to our own tracker, without your address or the link. See our <a href="/privacy">privacy page</a>.</p>
 
         <h2 id="limits">Honest limits</h2>
         <ul>
           <li><strong>The first person to open the link gets the secret.</strong> If that&rsquo;s the wrong person, your recipient will find it gone. Change the password right away.</li>
           <li><strong>We can&rsquo;t recover anything.</strong> Once it&rsquo;s read or expired, there is no copy.</li>
           <li><strong>A reader can still copy what they see.</strong> BurnSlip clears the trail, not their screenshots.</li>
-          <li><strong>You trust the page we serve.</strong> We can&rsquo;t unlock what&rsquo;s stored, but like any website, someone who took over our server could change the page itself. The code is <a href="https://github.com/Kevinchamplin/burnslip" rel="noopener">public</a>, and the <a href="/ai#local">tool for your own computer</a> locks and opens secrets without our page.</li>
+          <li><strong>You trust the page we serve.</strong> We can&rsquo;t unlock what&rsquo;s stored, but like any website, someone who took over our server could change the page itself. The code is <a href="https://github.com/Kevinchamplin/burnslip" rel="noopener">open source</a>, and the <a href="/ai#local">tool for your own computer</a> locks and opens secrets without our page.</li>
           <li><strong>Your device matters.</strong> If a computer is infected, no website can keep a secret typed on it.</li>
           <li><strong>It&rsquo;s for text,</strong> up to 100,000 characters. It doesn&rsquo;t send files.</li>
         </ul>

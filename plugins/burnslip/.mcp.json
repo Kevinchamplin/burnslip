@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "burnslip": {
+      "type": "http",
+      "url": "https://burnslip.com/mcp"
+    }
+  }
+}

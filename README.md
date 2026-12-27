@@ -17,26 +17,35 @@ This repository holds the site and the local tool, so you can check that for you
 
 Setup steps for Claude, ChatGPT, Grok, Gemini and coding tools: [burnslip.com/ai](https://burnslip.com/ai).
 
+### Claude Code plugin
+
+The connector plus a short skill for sending and collecting secrets safely:
+
+```sh
+claude plugin marketplace add Kevinchamplin/burnslip
+claude plugin install burnslip@burnslip
+```
+
 ## Local tool
 
 It needs Node 20 or newer and has no dependencies.
 
 ```sh
 # type or paste a secret, get a link
-npx -y github:Kevinchamplin/burnslip#v1.0.0
+npx -y github:Kevinchamplin/burnslip#v1.0.1
 
 # from another program
-pbpaste | npx -y github:Kevinchamplin/burnslip#v1.0.0 --expires 1h
+pbpaste | npx -y github:Kevinchamplin/burnslip#v1.0.1 --expires 1h
 
 # open a link you were sent: paste it when asked (this uses it up)
-npx -y github:Kevinchamplin/burnslip#v1.0.0 open
+npx -y github:Kevinchamplin/burnslip#v1.0.1 open
 ```
 
 As an MCP server for an assistant that runs on your machine:
 
 ```sh
-claude mcp add --scope user burnslip-local -- npx -y github:Kevinchamplin/burnslip#v1.0.0 mcp
-codex mcp add burnslip-local -- npx -y github:Kevinchamplin/burnslip#v1.0.0 mcp
+claude mcp add --scope user burnslip-local -- npx -y github:Kevinchamplin/burnslip#v1.0.1 mcp
+codex mcp add burnslip-local -- npx -y github:Kevinchamplin/burnslip#v1.0.1 mcp
 ```
 
 - `create_secret_link` makes a password on your machine and returns only the link. It can also send text, or a file from a folder you allow with `--allow-files <folder>`, but never a hidden one such as `.env`.
@@ -55,6 +64,7 @@ More at [burnslip.com/docs](https://burnslip.com/docs).
 ## What's here
 
 - `cli/` the local tool
+- `plugins/burnslip/` the Claude Code plugin, and `server.json` the MCP Registry listing
 - `public/` the site, its API (`api.php`), the connector (`mcp.php`) and the browser encryption (`assets/crypto.js`)
 - `error-reporter.php` is an optional file for a site's own error tracking. Ours isn't here because it holds our settings; `public/lib/bootstrap.php` shows what is removed before it runs
 - `schema.sql`, `config.sample.php`, `cron/` what the site needs to run
@@ -64,4 +74,4 @@ Found a security problem? See [SECURITY.md](SECURITY.md).
 
 ## License
 
-You're welcome to read and check this code, and to run the local tool to use BurnSlip. No open source license has been chosen yet, so other rights are reserved. The BurnSlip name and logo belong to Champlin Enterprises, LLC. The Bricolage Grotesque font is under the [SIL Open Font License](OFL.txt).
+The code is under the [MIT license](LICENSE). The BurnSlip name, logo and artwork (`public/assets/brand/`, and the share images in `public/assets/`) aren't: they belong to Champlin Enterprises, LLC, so please use your own if you run a copy. The Bricolage Grotesque font is under the [SIL Open Font License](OFL.txt).

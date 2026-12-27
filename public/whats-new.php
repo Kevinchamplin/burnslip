@@ -17,6 +17,15 @@ ot_nav('news');
     </section>
     <div class="wrap releases">
       <section class="release">
+        <h2>Open source, and a plugin for Claude Code</h2>
+        <p class="release-date">December 2026</p>
+        <ul>
+          <li>The <a href="https://github.com/Kevinchamplin/burnslip" rel="noopener">code</a> is now under the MIT license, so anyone can use and build on it.</li>
+          <li>A <a href="/ai#coding">Claude Code plugin</a> that adds BurnSlip in two commands.</li>
+          <li>A <a href="/privacy">privacy page</a> that says what we keep, and for how long.</li>
+        </ul>
+      </section>
+      <section class="release">
         <h2>BurnSlip works with your AI</h2>
         <p class="release-date">December 2026</p>
         <ul>

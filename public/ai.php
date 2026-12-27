@@ -26,7 +26,7 @@ $cmd = function (string $text, string $label): string {
         . '<button type="button" class="cmd-copy" data-copy="' . htmlspecialchars($text, ENT_QUOTES) . '" aria-label="Copy ' . htmlspecialchars($label, ENT_QUOTES) . '">Copy</button></div>';
 };
 $address = OT_BASE_URL . '/mcp';
-$local   = 'npx -y github:Kevinchamplin/burnslip#v1.0.0';
+$local   = 'npx -y github:Kevinchamplin/burnslip#v1.0.1';
 ?>
   <main id="main">
     <section class="hero-band">
@@ -96,8 +96,13 @@ $local   = 'npx -y github:Kevinchamplin/burnslip#v1.0.0';
 
 
         <h2 id="coding">Coding tools</h2>
-        <p>Claude Code:</p>
-        <?= $cmd("claude mcp add --scope user --transport http burnslip $address", 'the Claude Code command') ?>
+        <p>Claude Code: add the BurnSlip plugin. It brings the connector and guidance for handling secrets safely. Run these two commands:</p>
+        <?= $cmd('claude plugin marketplace add Kevinchamplin/burnslip', 'the first Claude Code command') ?>
+
+        <?= $cmd('claude plugin install burnslip@burnslip', 'the second Claude Code command') ?>
+
+        <p>Or add only the connector:</p>
+        <?= $cmd("claude mcp add --scope user --transport http burnslip $address", 'the Claude Code connector command') ?>
 
         <p>Codex:</p>
         <?= $cmd("codex mcp add burnslip --url $address", 'the Codex command') ?>
@@ -123,7 +128,7 @@ $local   = 'npx -y github:Kevinchamplin/burnslip#v1.0.0';
         <p>It works without an assistant too. Run it, paste a secret and get a link:</p>
         <?= $cmd($local, 'the terminal command') ?>
 
-        <p>It can&rsquo;t read your files unless you start it with a folder you choose, using <code>--allow-files</code>. <a href="https://github.com/Kevinchamplin/burnslip" rel="noopener">Read the code on GitHub</a>.</p>
+        <p>It can&rsquo;t read your files unless you start it with a folder you choose, using <code>--allow-files</code>. <a href="https://github.com/Kevinchamplin/burnslip" rel="noopener">Read the code on GitHub</a>. It&rsquo;s open source under the MIT license.</p>
 
         <h2 id="sees">What the AI sees</h2>
         <div class="table-wrap"><table>

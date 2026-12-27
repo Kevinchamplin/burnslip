@@ -1,0 +1,1 @@
+The BurnSlip name, logo, icons and images in this folder belong to Champlin Enterprises, LLC. They aren't covered by the MIT license on the code. If you run your own copy, please use your own name and artwork.

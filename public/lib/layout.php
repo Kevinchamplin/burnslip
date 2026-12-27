@@ -202,6 +202,7 @@ function ot_footer(): void
         <p class="footer-head">BurnSlip</p>
         <a href="/docs">How it works</a>
         <a href="/docs#limits">Honest limits</a>
+        <a href="/privacy">Privacy</a>
         <a href="/ai">Use with AI</a>
         <a href="https://github.com/Kevinchamplin/burnslip" rel="noopener">Source code</a>
         <a href="/whats-new">What's new</a>

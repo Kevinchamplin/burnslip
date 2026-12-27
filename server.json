@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Kevinchamplin/burnslip",
+  "title": "BurnSlip",
+  "description": "Send a password or private note as a link that opens once. The assistant never sees the secret.",
+  "version": "2.5.0",
+  "websiteUrl": "https://burnslip.com/ai",
+  "repository": {
+    "url": "https://github.com/Kevinchamplin/burnslip",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://burnslip.com/assets/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://burnslip.com/mcp"
+    }
+  ]
+}
