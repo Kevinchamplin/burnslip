@@ -2,13 +2,6 @@
 
 Send a password, API key or private note as a link that opens once. You enter the secret in your own browser, so it never appears in the conversation. Free, with no account.
 
-## Install
-
-```sh
-claude plugin marketplace add Kevinchamplin/burnslip
-claude plugin install burnslip@burnslip
-```
-
 ## What you can ask
 
 - "Help me send my accountant a password."
@@ -24,7 +17,7 @@ claude plugin install burnslip@burnslip
 
 The connector takes only the options for the page: how long the link lasts, and whether to make a password and how long. It has no field for a secret and refuses anything else. Your browser encrypts the secret on burnslip.com before it's sent, and the key stays in the part of the link browsers never send to a server.
 
-The plugin has no hooks or scripts, installs nothing else and reads none of your files.
+The plugin runs no code on your computer and reads none of your files.
 
 ## Know the limits
 

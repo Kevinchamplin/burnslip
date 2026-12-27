@@ -1,7 +1,7 @@
 {
   "name": "burnslip",
   "displayName": "BurnSlip",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Send a password, API key or private note as a link that opens once, without putting the secret in the conversation.",
   "author": {
     "name": "Champlin Enterprises, LLC",
@@ -17,5 +17,6 @@
     "encryption",
     "security"
   ],
-  "privacyPolicyUrl": "https://burnslip.com/privacy"
+  "privacyPolicyUrl": "https://burnslip.com/privacy",
+  "termsOfServiceUrl": "https://burnslip.com/terms"
 }
