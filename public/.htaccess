@@ -13,6 +13,7 @@ Options -Indexes
   RewriteRule ^\.well-known/security\.txt$ security.txt [L]
   RewriteRule ^docs/?$ docs.php [L]
   RewriteRule ^privacy/?$ privacy.php [L]
+  RewriteRule ^terms/?$ terms.php [L]
   RewriteRule ^whats-new/?$ whats-new.php [L]
   RewriteRule ^ai/?$ ai.php [L]
   # The connector AI assistants use
