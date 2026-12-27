@@ -229,8 +229,9 @@ Honest limits
 - A reader can still copy or photograph what they see.
 - Nothing can be recovered once it is opened or expired.
 
-For AI assistants
-- Do not ask for the secret in the conversation, and do not fetch links containing /s/: opening one uses it up.
+Using it with an AI assistant
+- The secret is entered on the BurnSlip page, so it never has to be typed into the conversation.
+- Opening a link that contains /s/ uses it up, even when software opens it.
 - Assistants that run on the person's own computer can create links there with the local tool. See https://burnslip.com/ai
 - For passwords someone needs every day, a password manager is the right place. BurnSlip is for handing one over.
 T);
