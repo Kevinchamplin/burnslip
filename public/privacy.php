@@ -44,11 +44,12 @@ ot_nav('privacy');
             <tr><th scope="row">Its details</th><td>When it was made and expires, whether it needs a passphrase, and a one-way fingerprint that checks the reader has the whole link</td><td>Deleted with the secret</td></tr>
             <tr><th scope="row">Counts of links made and opened, by network address</th><td>To stop abuse</td><td>A few hours</td></tr>
             <tr><th scope="row">Two running totals</th><td>How many links have been made and opened in all, with nothing about who. The home page shows one</td><td>Kept</td></tr>
-            <tr><th scope="row">Web server logs</th><td>Network address, time, page and browser type, to keep the site running, stop abuse and count visits</td><td>No fixed limit</td></tr>
+            <tr><th scope="row">Web server logs</th><td>Network address, time, page and browser type, to keep the site running, stop abuse and count visits</td><td>About 4 weeks</td></tr>
             <tr><th scope="row">Error reports</th><td>To fix problems. They leave out your address and the link</td><td>No fixed limit</td></tr>
           </tbody>
         </table></div>
-        <p>Server logs include the part of a link before the <code>#</code>, which can&rsquo;t open it. Nightly database backups leave out the scrambled secrets and the counts by network address.</p>
+        <p>Server logs include the part of a link before the <code>#</code>, which can&rsquo;t open it. The server&rsquo;s security filter keeps its own short log of requests for about a week.</p>
+        <p><strong>Backups.</strong> Our nightly database backup leaves out the scrambled secrets and the counts by network address. The whole server is also backed up every night in case it fails. A secret waiting to be opened at that moment is in that copy, still scrambled and without its key. So are the logs and the counts by network address. Those backups are kept for up to about six months. We don&rsquo;t use them to bring secrets back.</p>
 
         <h2 id="ai">With an AI assistant</h2>
         <p>The connector takes only the options for your page: how long the link lasts, and whether to make a password and how long. It has no field for a secret, and we don&rsquo;t record the options. Our server logs show the address the request came from, as they do for any visitor.</p>

@@ -28,7 +28,7 @@ if (function_exists('newrelic_disable_autorum')) {
     newrelic_disable_autorum();
 }
 
-const OT_VERSION            = '2.5.0';
+const OT_VERSION            = '2.5.1';
 const OT_BASE_URL           = 'https://burnslip.com';
 const OT_MAX_CIPHERTEXT_B64 = 400100;  // 100,000 characters at 3 bytes each, plus padding and the GCM tag
 const OT_MAX_BODY           = 410000;  // the largest create request, with room for its other fields
