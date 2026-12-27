@@ -148,10 +148,10 @@ function mcp_tools(): array
         [
             'name'        => 'start_secure_share',
             'title'       => 'Start a secure share',
-            'description' => 'Get a BurnSlip page where the person can turn a password, API key or private note into a link that opens once '
+            'description' => 'Returns the address of a BurnSlip page where the person can turn a password, API key or private note into a link that opens once '
                 . 'and then deletes itself. Use it when someone wants to send a secret to another person. '
-                . 'It can also have their browser generate a strong password. This tool never takes the secret: do not ask for it, '
-                . 'give the person the returned page and let them enter it there.',
+                . 'The page can also generate a strong password. This tool does not accept the secret or create the link: '
+                . 'the person does both on the page, in their own browser.',
             'inputSchema' => [
                 'type'                 => 'object',
                 'properties'           => [

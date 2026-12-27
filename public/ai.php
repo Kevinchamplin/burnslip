@@ -57,6 +57,7 @@ $local   = 'npx -y github:Kevinchamplin/burnslip#v1.0.1';
         <a href="#ask">What to ask</a>
         <a href="#local">On your own computer</a>
         <a href="#sees">What the AI sees</a>
+        <a href="#trouble">If it isn&rsquo;t working</a>
       </nav>
       <article class="prose">
         <h2 id="address">One address works everywhere</h2>
@@ -141,6 +142,14 @@ $local   = 'npx -y github:Kevinchamplin/burnslip#v1.0.1';
         </table></div>
         <p>An assistant on your computer runs with your access, so it can read what you can, including a secret saved to a file. The connector is the stricter choice: the secret goes from your browser to the reader&rsquo;s, and the assistant holds nothing that opens it.</p>
         <div class="callout"><p><strong>A link in a chat is still a live link.</strong> When the local tool puts one in your conversation, anyone who can read that chat could open it first. Send it on soon, and pick a short expiry.</p></div>
+
+        <h2 id="trouble">If it isn&rsquo;t working</h2>
+        <ul>
+          <li><strong>The connector won&rsquo;t connect.</strong> Check that the address is exactly <code>https://burnslip.com/mcp</code>, and choose no sign-in if you&rsquo;re asked.</li>
+          <li><strong>The assistant doesn&rsquo;t use it.</strong> Make sure the connector is turned on for that chat, then ask for BurnSlip by name.</li>
+          <li><strong>A link says it&rsquo;s already gone.</strong> It was opened, or it expired. We can&rsquo;t bring it back, so ask for a new one. If the right person didn&rsquo;t open it, change that password.</li>
+          <li><strong>Something else?</strong> <a href="https://champlinenterprises.com/contact" rel="noopener">Send us a message</a>, but never include the secret or its link.</li>
+        </ul>
 
         <h2 id="faq">Fair questions</h2>
         <?php foreach ($faq as $q => $a): ?>
